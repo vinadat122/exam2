@@ -1,0 +1,31 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+a{
+    text-decoration: none; 
+}
+a:hover{
+    color: rgb(211, 211, 211);
+    transition: all 0.3s ease; 
+}
+.ratioa .text1{
+    margin-bottom: 30px;
+}
+input{
+    border-radius: 3px;
+}
+.footer{
+    margin-top: 30px;
+    display: flex;
+    align-items: center;
+    padding-left: 30px;
+    height: 80px;
+    background-color: rgb(232, 232, 232);
+    color: blue;
+    font-weight: 500;
+}
+.header{
+    margin-bottom: 30px;
+}
